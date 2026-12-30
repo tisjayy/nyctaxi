@@ -1,4 +1,4 @@
-pyspark==3.5.1
+pyspark==3.5.8
 findspark==2.0.1
 dask==2025.1.0
 pandas==2.2.3
